@@ -106,7 +106,11 @@ export const createKvBlobStore = (namespace: KVNamespace): BlobStoreAdapter => {
       if (stale === null) break;
       await namespace.delete(`${CHUNK_PREFIX}${key}:${index}`);
     }
-    const digest = await crypto.subtle.digest("SHA-256", bytes);
+    // TS 6 types Uint8Array over ArrayBufferLike; workerd accepts the view directly.
+    const digest = await crypto.subtle.digest(
+      "SHA-256",
+      bytes as unknown as BufferSource,
+    );
     const metadata: BlobMetadata = {
       size: bytes.byteLength,
       chunks,
