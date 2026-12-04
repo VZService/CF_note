@@ -1,6 +1,6 @@
 <div align="center">
   <h1>
-    <img src="assets/brand/edgeever-icon.svg" alt="EdgeEver logo" width="48" align="absmiddle" /> EdgeEver
+    <img src="assets/brand/edgeever-icon.svg" alt="VNote logo" width="48" align="absmiddle" /> VNote
   </h1>
   <p>
     <b>AI-native note-taking app & Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.</b>
@@ -12,7 +12,7 @@
     <a href="https://github.com/tianma-if/edgeever/pkgs/container/edgeever"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fghcr-badge.elias.eu.org%2Fapi%2Ftianma-if%2Fedgeever%2Fedgeever&query=downloadCount&style=social&logo=docker&label=Docker%20Pulls" alt="Docker Pulls" /></a>
     <a href="https://www.producthunt.com/products/edgeever?utm_source=other&utm_medium=social"><img src="https://img.shields.io/badge/Product%20Hunt-ea532a?style=social&logo=product-hunt" alt="Product Hunt" /></a>
     <a href="https://hellogithub.com/repository/tianma-if/edgeever" target="_blank"><img src="https://api.hellogithub.com/v1/widgets/recommend.svg?rid=150fee4403f6433880bda91e9576ac06&claim_uid=TWNAjisURpnhL1l&theme=small" alt="Featured｜HelloGitHub" /></a>
-    <a href="#sponsor--support"><img src="https://img.shields.io/badge/Sponsor-EdgeEver-ea4aaa?logo=github-sponsors" alt="Sponsor & Support" /></a>
+    <a href="#sponsor--support"><img src="https://img.shields.io/badge/Sponsor-VNote-ea4aaa?logo=github-sponsors" alt="Sponsor & Support" /></a>
   </p>
   <p>
     <a href="https://trendshift.io/repositories/82131" target="_blank"><img src="https://trendshift.io/api/badge/repositories/82131" alt="tianma-if/edgeever | Trendshift" width="250" height="55" /></a>
@@ -29,18 +29,18 @@
     <a href="docs/note-migration-guide.en-US.md">📥 Note Migration</a>
   </p>
   <p align="center">
-    <img src="assets/readme/edgeever-hero-v8-en.png" alt="EdgeEver Workspace Preview" width="800" />
+    <img src="assets/readme/edgeever-hero-v8-en.png" alt="VNote Workspace Preview" width="800" />
   </p>
 </div>
 
-EdgeEver is a modern, open-source notes and knowledge base workspace. It preserves the classic, high-efficiency three-pane productivity workflow (Tree View · Note List · Editor) while offering an open data architecture and seamless AI Agent integration for complete ownership and smart productivity.
+VNote is a modern, open-source notes and knowledge base workspace. It preserves the classic, high-efficiency three-pane productivity workflow (Tree View · Note List · Editor) while offering an open data architecture and seamless AI Agent integration for complete ownership and smart productivity.
 
 > 💡 **Serverless & 100% Free Forever**
-> EdgeEver can run within Cloudflare's free quotas with no server purchase or VPS maintenance. Users who prefer a VPS, NAS, or home server can deploy the same application with Docker.
+> VNote can run within Cloudflare's free quotas with no server purchase or VPS maintenance. Users who prefer a VPS, NAS, or home server can deploy the same application with Docker.
 
-> ⭐ If EdgeEver is useful to you, consider giving it a Star. Your support helps more people discover the project.
+> ⭐ If VNote is useful to you, consider giving it a Star. Your support helps more people discover the project.
 
-## Why EdgeEver
+## Why VNote
 
 Many users of **note-taking apps and personal knowledge bases** simply want a **reliable, open, and fast** personal knowledge base. However, existing mainstream solutions all present tradeoffs:
 
@@ -51,7 +51,7 @@ Many users of **note-taking apps and personal knowledge bases** simply want a **
 * **SiYuan**: Powerful with self-hosting support, but its UI and interaction feel closer to heavy Obsidian-style PKMs than the intuitive three-pane experience of traditional commercial cloud note apps, and its granular "block-level" architecture also imposes noticeable cognitive overhead for quick daily capture and continuous prose writing. Furthermore, it lacks a true zero-cost serverless deployment tier, and multi-device sync relies on paid official subscriptions or paying extra to unlock S3/WebDAV sync features with your own storage.
 * **AFFiNE**: Blending docs with infinite whiteboards, AFFiNE is the heavyweight aircraft carrier of the open-source world—yet for daily personal notes, most people want a nimble, zero-fuel electric scooter that is always ready. Like SiYuan above, it carries noticeable overhead for everyday writing, and its spatial canvas format further limits pure Markdown portability; for sync, the free cloud tier enforces storage, file-size, and history quotas (requiring a paid plan to expand), while self-hosting requires maintaining a multi-service stack such as PostgreSQL and Redis.
 
-**EdgeEver fills this gap**: The entire stack is open source, delivering truly **seamless, low-latency, instant multi-device cloud sync** with full self-hosting freedom. It keeps the three-pane layout you know, stays silky-smooth and lightweight even with 10,000+ notes, and ships native AI agents with zero-cost deployment.
+**VNote fills this gap**: The entire stack is open source, delivering truly **seamless, low-latency, instant multi-device cloud sync** with full self-hosting freedom. It keeps the three-pane layout you know, stays silky-smooth and lightweight even with 10,000+ notes, and ships native AI agents with zero-cost deployment.
 
 ## Online Demo
 
@@ -64,11 +64,11 @@ The public demo resets every day at 3:00 AM (China Standard Time) and restores s
 ### Client Downloads
 
 <p>
-  <a href="https://github.com/tianma-if/edgeever/releases/latest"><img src="assets/readme/platforms/macos.svg" alt="Download EdgeEver for macOS" width="40" height="40" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/tianma-if/edgeever/releases/latest"><img src="assets/readme/platforms/windows.svg" alt="Download EdgeEver for Windows" width="40" height="40" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/tianma-if/edgeever/releases/latest"><img src="assets/readme/platforms/tux.svg" alt="Download the EdgeEver Linux x86_64 AppImage Preview" width="40" height="40" /></a>&nbsp;&nbsp;
-  <a href="https://play.google.com/store/apps/details?id=org.edgeever.mobile"><img src="assets/readme/platforms/google-play.svg" alt="Download EdgeEver for Android from Google Play" width="40" height="40" /></a>&nbsp;&nbsp;
-  <a href="https://apps.apple.com/us/app/edgeever/id6792625631"><img src="assets/readme/platforms/app-store.svg" alt="Download EdgeEver for iOS from the App Store" width="40" height="40" /></a>
+  <a href="https://github.com/tianma-if/edgeever/releases/latest"><img src="assets/readme/platforms/macos.svg" alt="Download VNote for macOS" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/tianma-if/edgeever/releases/latest"><img src="assets/readme/platforms/windows.svg" alt="Download VNote for Windows" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/tianma-if/edgeever/releases/latest"><img src="assets/readme/platforms/tux.svg" alt="Download the VNote Linux x86_64 AppImage Preview" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://play.google.com/store/apps/details?id=org.edgeever.mobile"><img src="assets/readme/platforms/google-play.svg" alt="Download VNote for Android from Google Play" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://apps.apple.com/us/app/edgeever/id6792625631"><img src="assets/readme/platforms/app-store.svg" alt="Download VNote for iOS from the App Store" width="40" height="40" /></a>
 </p>
 
 > The iOS app requires an Apple ID from outside mainland China.
@@ -76,9 +76,9 @@ The public demo resets every day at 3:00 AM (China Standard Time) and restores s
 ### Browser Web Clipper Extension
 
 <p>
-  <a href="https://chromewebstore.google.com/detail/edgeever-web-clipper/gjadpfmanienmlofajibkfkkpfdkclgo"><img src="https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/chrome/chrome.svg" alt="Install EdgeEver Web Clipper for Google Chrome" width="36" height="36" /></a>&nbsp;&nbsp;
-  <a href="https://chromewebstore.google.com/detail/edgeever-web-clipper/gjadpfmanienmlofajibkfkkpfdkclgo"><img src="https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/edge/edge.svg" alt="Install EdgeEver Web Clipper for Microsoft Edge" width="36" height="36" /></a>&nbsp;&nbsp;
-  <a href="https://addons.mozilla.org/firefox/addon/edgeever-web-clipper/"><img src="https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/firefox/firefox.svg" alt="Install EdgeEver Web Clipper for Firefox" width="36" height="36" /></a>
+  <a href="https://chromewebstore.google.com/detail/edgeever-web-clipper/gjadpfmanienmlofajibkfkkpfdkclgo"><img src="https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/chrome/chrome.svg" alt="Install VNote Web Clipper for Google Chrome" width="36" height="36" /></a>&nbsp;&nbsp;
+  <a href="https://chromewebstore.google.com/detail/edgeever-web-clipper/gjadpfmanienmlofajibkfkkpfdkclgo"><img src="https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/edge/edge.svg" alt="Install VNote Web Clipper for Microsoft Edge" width="36" height="36" /></a>&nbsp;&nbsp;
+  <a href="https://addons.mozilla.org/firefox/addon/edgeever-web-clipper/"><img src="https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/firefox/firefox.svg" alt="Install VNote Web Clipper for Firefox" width="36" height="36" /></a>
 </p>
 
 - Extract clean Markdown from web articles, clip selected text and images, or capture custom webpage regions directly to your self-hosted instance.
@@ -101,7 +101,7 @@ An all-in-one workspace connecting inspiration capture, deep creation, and knowl
 
 ## More Than Notes
 
-Beyond personal note-taking and knowledge management, EdgeEver also works directly as a **foundation for AI-automated content creation**. With native MCP / ACP, an open plugin system (supporting scheduled tasks and built-in AI calls), multi-format notes (documents, multi-dimensional tables, diagrams, infographics, posters), and omnichannel capture and publishing, you can use AI agents or plugins to drive an end-to-end content workflow from material intake and automated generation to human review and one-click publishing.
+Beyond personal note-taking and knowledge management, VNote also works directly as a **foundation for AI-automated content creation**. With native MCP / ACP, an open plugin system (supporting scheduled tasks and built-in AI calls), multi-format notes (documents, multi-dimensional tables, diagrams, infographics, posters), and omnichannel capture and publishing, you can use AI agents or plugins to drive an end-to-end content workflow from material intake and automated generation to human review and one-click publishing.
 
 ## Deployment
 
@@ -114,7 +114,7 @@ For Cloudflare, choose either of the following online deployment options:
 Copy the prompt below directly into an AI Agent (such as Codex, Claude Code, DeepSeek Harness, WorkBuddy, Antigravity, etc.). During execution, if access to GitHub or Cloudflare is required, review the requested permissions and follow the prompts to authorize access.
 
 ```text
-Deploy EdgeEver entirely through GitHub and Cloudflare:
+Deploy VNote entirely through GitHub and Cloudflare:
 1. Fork https://github.com/tianma-if/edgeever.
 2. Create D1 `edgeever` and R2 `edgeever-resources` in Cloudflare.
 3. In Workers & Pages, select "Start with Hello World!" to create and deploy a placeholder Worker
@@ -125,7 +125,7 @@ Deploy EdgeEver entirely through GitHub and Cloudflare:
 5. Only after the Secret is deployed, open this Worker's Settings → Builds → Connect
    and connect the Fork's `main` branch.
 6. In this Worker's Settings → Builds → API token, select or create the Cloudflare API token used for deployment, with D1 read/edit permission for the target account.
-7. In the Fork's GitHub repository, open Actions → Update deployed EdgeEver, enable the workflow if prompted, and select Run workflow on `main`. After confirming in Cloudflare that the corresponding build succeeded and deployment completed, verify `/api/health` and `/api/openapi.json`, then log in with the administrator
+7. In the Fork's GitHub repository, open Actions → Update deployed VNote, enable the workflow if prompted, and select Run workflow on `main`. After confirming in Cloudflare that the corresponding build succeeded and deployment completed, verify `/api/health` and `/api/openapi.json`, then log in with the administrator
    username and password.
    This workflow will automatically sync future stable releases and fixes.
 ```
@@ -139,13 +139,13 @@ Deploy EdgeEver entirely through GitHub and Cloudflare:
 
 Complete the following 7 web steps strictly in order:
 
-1. **Fork the Repository**: Click **Fork** at the top right of GitHub to fork EdgeEver into your personal account.
+1. **Fork the Repository**: Click **Fork** at the top right of GitHub to fork VNote into your personal account.
 2. **Create Cloudflare Resources**: Create D1 `edgeever` and R2 `edgeever-resources`.
 3. **Create the Worker**: In Cloudflare Workers & Pages, select Create application → Start with Hello World! to create and deploy a placeholder Worker named `edgeever`. Do not connect a Git repository yet.
 4. **Set the Administrator Password**: Under the Worker’s Settings → Variables and Secrets, add `EDGE_EVER_AUTH_PASSWORD` as type Secret and click Deploy. Its value is your chosen login password, preferably at least 32 characters. Complete this before connecting the Fork.
 5. **Connect the Fork**: In the existing Worker’s Settings → Builds → Connect, select the Fork and production branch `main`.
 6. **Configure Deployment Permissions**: In this Worker's Settings → Builds → API token, select or create the Cloudflare API token used for deployment, with D1 read/edit permission for the target account.
-7. **Build & Verify**: In the Fork's GitHub repository, open Actions → Update deployed EdgeEver, enable the workflow if prompted, and select Run workflow on `main`. After confirming in Cloudflare that the corresponding build succeeded and deployment completed, confirm `/api/health` returns `200` and verify login. This workflow will automatically sync future stable releases and fixes.
+7. **Build & Verify**: In the Fork's GitHub repository, open Actions → Update deployed VNote, enable the workflow if prompted, and select Run workflow on `main`. After confirming in Cloudflare that the corresponding build succeeded and deployment completed, confirm `/api/health` returns `200` and verify login. This workflow will automatically sync future stable releases and fixes.
 
 > 📖 For full step-by-step instructions and configuration details, see the [Online Deployment Guide](docs/deploy-cloudflare-button.md).
 
@@ -162,7 +162,7 @@ Complete the following 7 web steps strictly in order:
 
 ### Option C: Docker on a VPS or NAS
 
-Docker runs the same frontend, API routes, services, authentication, MCP implementation, and migrations as Cloudflare. The container uses SQLite with local files or S3-compatible attachment storage and supports `amd64` and `arm64`. See [Deploy EdgeEver with Docker](docs/deploy-docker.md) and [Self-hosting and Docker architecture](docs/self-hosting-architecture.md).
+Docker runs the same frontend, API routes, services, authentication, MCP implementation, and migrations as Cloudflare. The container uses SQLite with local files or S3-compatible attachment storage and supports `amd64` and `arm64`. See [Deploy VNote with Docker](docs/deploy-docker.md) and [Self-hosting and Docker architecture](docs/self-hosting-architecture.md).
 
 Use the GitHub-hosted installer and the official GHCR image:
 
@@ -170,7 +170,7 @@ Use the GitHub-hosted installer and the official GHCR image:
 curl -fsSL https://edgeever.org/install.sh | bash
 ```
 
-The command pulls the latest image, generates an administrator password, and starts EdgeEver with Docker Compose.
+The command pulls the latest image, generates an administrator password, and starts VNote with Docker Compose.
 
 See the [Docker deployment guide](docs/deploy-docker.md) for manual deployment and configuration.
 
@@ -182,20 +182,20 @@ After installation, updates run automatically each day by default. To update man
 
 ### Data Backup, Export & Migration
 
-Whether for routine data backups, seamless cross-instance migration, or switching from existing note platforms, EdgeEver provides reliable, complete data mobility:
+Whether for routine data backups, seamless cross-instance migration, or switching from existing note platforms, VNote provides reliable, complete data mobility:
 
-- **EdgeEver Native Backup & Restore**: In the app, go to **Profile** -> **Import and export** to export or import an EdgeEver ZIP archive at any time. The extracted `notes/` directory keeps clean plaintext Markdown files and attachments for local archival or direct reading, while internal structured metadata enables lossless full restoration across different EdgeEver instances. Importing preserves existing unrelated data on the target instance and automatically overwrites records with matching IDs.
+- **VNote Native Backup & Restore**: In the app, go to **Profile** -> **Import and export** to export or import an VNote ZIP archive at any time. The extracted `notes/` directory keeps clean plaintext Markdown files and attachments for local archival or direct reading, while internal structured metadata enables lossless full restoration across different VNote instances. Importing preserves existing unrelated data on the target instance and automatically overwrites records with matching IDs.
 - **Desktop Scheduled Auto-Backup & Off-Site Copy**: Under **Backup & Import** in the desktop app, you can enable scheduled local backups (weekly or monthly) with a custom folder, snapshot retention count, and automatic creation of standard ZIP or encrypted `.edgeever.enc` archives whenever content changes, plus automatic WebDAV uploads to a NAS or compatible storage after each local backup.
-- **Smooth Migration from Third-Party Apps**: Whether importing via the native one-click GUI (supporting complete notes, hierarchies, and attachments from Evernote, Obsidian, Notion, SiYuan, flomo, Joplin, and generic Markdown files/folders) or migrating from Memos and other platforms via AI Agent & MCP, EdgeEver provides seamless, verified data mobility. See the [Third-Party Notes Migration Guide](docs/note-migration-guide.en-US.md).
+- **Smooth Migration from Third-Party Apps**: Whether importing via the native one-click GUI (supporting complete notes, hierarchies, and attachments from Evernote, Obsidian, Notion, SiYuan, flomo, Joplin, and generic Markdown files/folders) or migrating from Memos and other platforms via AI Agent & MCP, VNote provides seamless, verified data mobility. See the [Third-Party Notes Migration Guide](docs/note-migration-guide.en-US.md).
 
 ### AI & MCP Protocol Integration
 
-Create an API token in **Profile** -> **API / MCP** (supporting full-workspace or granular per-notebook read/write permissions) and copy the Remote MCP configuration in one click to let AI Agents such as Claude Code, Codex, DeepSeek Harness, and Antigravity securely manage your knowledge base within granted permissions. EdgeEver supports full CRUD for text notes, visual diagram notes (mind maps, flowcharts, and architecture diagrams), structured table notes, and native poster notes. Agents can also manage notebook hierarchies, tags, attachments, revision history, note templates, and AI instructions.
+Create an API token in **Profile** -> **API / MCP** (supporting full-workspace or granular per-notebook read/write permissions) and copy the Remote MCP configuration in one click to let AI Agents such as Claude Code, Codex, DeepSeek Harness, and Antigravity securely manage your knowledge base within granted permissions. VNote supports full CRUD for text notes, visual diagram notes (mind maps, flowcharts, and architecture diagrams), structured table notes, and native poster notes. Agents can also manage notebook hierarchies, tags, attachments, revision history, note templates, and AI instructions.
 
-For client setup, token access levels, troubleshooting and suggested rules for agents, see [Using EdgeEver with MCP clients](docs/mcp-guide.md).
+For client setup, token access levels, troubleshooting and suggested rules for agents, see [Using VNote with MCP clients](docs/mcp-guide.md).
 
 > 💡 **Inspiration:**
-> Make AI your true knowledge orchestrator and creative co-pilot—instantly turn concepts into interactive mind maps, flowcharts, architecture diagrams, and structured tables, while supplying private context to your AI Agents. Paired with EdgeEver’s powerful rich-text editing and elegant typography, AI-assisted content becomes beautifully structured, polished, and publication-ready knowledge assets.
+> Make AI your true knowledge orchestrator and creative co-pilot—instantly turn concepts into interactive mind maps, flowcharts, architecture diagrams, and structured tables, while supplying private context to your AI Agents. Paired with VNote’s powerful rich-text editing and elegant typography, AI-assisted content becomes beautifully structured, polished, and publication-ready knowledge assets.
 
 ### Multi-Account Login & Storage Management
 
@@ -268,7 +268,7 @@ wrangler.toml     Cloudflare Workers, Assets, D1, R2 configuration
 
 #### Data Storage Model
 
-EdgeEver persists note content simultaneously across three formats to balance editing performance, open portability, and full-text search speed:
+VNote persists note content simultaneously across three formats to balance editing performance, open portability, and full-text search speed:
 
 ```text
 content_json      TipTap/ProseMirror document, the editor source of truth
@@ -286,7 +286,7 @@ content_text      Full-text search, summary generation, and indexing
 Community contributions are warmly welcome! Please keep the following guidelines in mind:
 
 - Please review the [Contribution Guide](CONTRIBUTING.md) before submitting code.
-- **Deployment Isolation**: If your GitHub Fork is also used to deploy EdgeEver, keep its `main` branch clean and deployment-only. Create a dedicated branch from official `upstream/main` for features/fixes and pull requests; do not develop on or run Sync fork directly on the deployment `main`.
+- **Deployment Isolation**: If your GitHub Fork is also used to deploy VNote, keep its `main` branch clean and deployment-only. Create a dedicated branch from official `upstream/main` for features/fixes and pull requests; do not develop on or run Sync fork directly on the deployment `main`.
 
 ---
 
@@ -296,13 +296,13 @@ Community contributions are warmly welcome! Please keep the following guidelines
 
 ### Telegram Community
 
-Welcome to the EdgeEver community, bringing together developers and creators exploring vibe coding and AI. Join us to discuss cutting-edge AI productivity and best practices for personal knowledge bases.
+Welcome to the VNote community, bringing together developers and creators exploring vibe coding and AI. Join us to discuss cutting-edge AI productivity and best practices for personal knowledge bases.
 
-👉 [Join the EdgeEver Telegram group](https://t.me/+GvKYnL37feUwOTNl)
+👉 [Join the VNote Telegram group](https://t.me/+GvKYnL37feUwOTNl)
 
 ## Related Projects
 
-- [LeeeFReader](https://github.com/tianma-if/leeef-reader) — An e-book reader by the same author that can automatically sync your book highlights and excerpts to EdgeEver.
+- [LeeeFReader](https://github.com/tianma-if/leeef-reader) — An e-book reader by the same author that can automatically sync your book highlights and excerpts to VNote.
 
 ## Friendly Links
 
@@ -310,28 +310,28 @@ Welcome to the EdgeEver community, bringing together developers and creators exp
 
 ## Sponsor & Support
 
-EdgeEver is a free and open-source project. Sustaining cross-platform client development, continuous device testing, code signing, and multi-runtime ecosystem maintenance requires ongoing dedication and resources.
+VNote is a free and open-source project. Sustaining cross-platform client development, continuous device testing, code signing, and multi-runtime ecosystem maintenance requires ongoing dedication and resources.
 
-- [Support EdgeEver](docs/sponsor.md) — Voluntary donation via WeChat Pay or Alipay
+- [Support VNote](docs/sponsor.md) — Voluntary donation via WeChat Pay or Alipay
 - [Sponsors & Partners](docs/partners.md) — Support infrastructure, developer tools, services, or community collaboration
 
 ## Acknowledgements
 
-- EdgeEver's note-taking product design was also informed by the publicly available product experiences of mature note-taking tools such as [Evernote](https://evernote.com/) and [Notion](https://www.notion.com/). The related features were independently designed and implemented by EdgeEver.
-- The product design of mind-map and visual-diagram notes was informed by the publicly available product experiences of [XMind](https://xmind.com/) and [ProcessOn](https://www.processon.com/). These features were independently designed and implemented by EdgeEver.
-- EdgeEver's poster design workspace draws inspiration from [Qiaomu Design](https://github.com/joeseesun/qiaomu-cover-design) by 向阳乔木 (joeseesun), and adapts its templates and typography engine under the MIT license.
-- The visual themes and typography of EdgeEver's image-sharing cards were inspired by [Firefly Card (流光卡片)](https://fireflycard.shushiai.com/). Thank you for the design inspiration.
-- EdgeEver's one-click WeChat publishing and featured article typography draw inspiration from [gzh-design-skill](https://github.com/isjiamu/gzh-design-skill) by isjiamu. Thank you for the layout and design inspiration.
+- VNote's note-taking product design was also informed by the publicly available product experiences of mature note-taking tools such as [Evernote](https://evernote.com/) and [Notion](https://www.notion.com/). The related features were independently designed and implemented by VNote.
+- The product design of mind-map and visual-diagram notes was informed by the publicly available product experiences of [XMind](https://xmind.com/) and [ProcessOn](https://www.processon.com/). These features were independently designed and implemented by VNote.
+- VNote's poster design workspace draws inspiration from [Qiaomu Design](https://github.com/joeseesun/qiaomu-cover-design) by 向阳乔木 (joeseesun), and adapts its templates and typography engine under the MIT license.
+- The visual themes and typography of VNote's image-sharing cards were inspired by [Firefly Card (流光卡片)](https://fireflycard.shushiai.com/). Thank you for the design inspiration.
+- VNote's one-click WeChat publishing and featured article typography draw inspiration from [gzh-design-skill](https://github.com/isjiamu/gzh-design-skill) by isjiamu. Thank you for the layout and design inspiration.
 
 ## Trademark and Brand Use
 
-The EdgeEver name, logo, and other brand identifiers distinguish the official project. Forks and modified versions may state that they are based on EdgeEver, but must not imply official status or mislead users. The open-source license does not grant trademark rights; other uses require prior written permission from the project maintainers.
+The VNote name, logo, and other brand identifiers distinguish the official project. Forks and modified versions may state that they are based on VNote, but must not imply official status or mislead users. The open-source license does not grant trademark rights; other uses require prior written permission from the project maintainers.
 
 ## Disclaimer
 
-EdgeEver is an independent open-source note-taking application developed and maintained by individuals and the community. It is not affiliated with, authorized, sponsored, or endorsed by Evernote Corporation or its affiliates.
+VNote is an independent open-source note-taking application developed and maintained by individuals and the community. It is not affiliated with, authorized, sponsored, or endorsed by Evernote Corporation or its affiliates.
 
-EdgeEver is self-hosted software. Except for official demo instances, project maintainers do not host, control, or review user content. Content stored or displayed by an instance is the responsibility of its users or operators and does not represent the maintainers' views.
+VNote is self-hosted software. Except for official demo instances, project maintainers do not host, control, or review user content. Content stored or displayed by an instance is the responsibility of its users or operators and does not represent the maintainers' views.
 
 ## Contributors
 

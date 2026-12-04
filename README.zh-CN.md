@@ -1,6 +1,6 @@
 <div align="center">
   <h1>
-    <img src="assets/brand/edgeever-icon.svg" alt="EdgeEver Logo" width="48" align="absmiddle" /> EdgeEver
+    <img src="assets/brand/edgeever-icon.svg" alt="VNote Logo" width="48" align="absmiddle" /> VNote
   </h1>
   <p>
     <b>AI 原生笔记应用与印象笔记 / Obsidian 替代方案。支持全平台瞬时同步、多形态富笔记（多维表格、思维导图、图表、海报）、网页剪藏与原生 MCP。Cloudflare 100% 免费托管或 Docker 自托管。</b>
@@ -29,18 +29,18 @@
     <a href="docs/note-migration-guide.md">📥 第三方笔记迁入</a>
   </p>
   <p align="center">
-    <img src="assets/readme/edgeever-hero-v8.png" alt="EdgeEver 产品工作区预览" width="800" />
+    <img src="assets/readme/edgeever-hero-v8.png" alt="VNote 产品工作区预览" width="800" />
   </p>
 </div>
 
-EdgeEver 是一款现代化的开源笔记与个人知识库工作区。它保留经典高效的三栏工作区体验（目录树 · 笔记列表 · 编辑写作），同时具备完全开放的数据架构与原生 AI Agent 联动能力，让个人知识沉淀更轻量、更自由。
+VNote 是一款现代化的开源笔记与个人知识库工作区。它保留经典高效的三栏工作区体验（目录树 · 笔记列表 · 编辑写作），同时具备完全开放的数据架构与原生 AI Agent 联动能力，让个人知识沉淀更轻量、更自由。
 
 > 💡 **终身免服务器，100% 免费**
-> EdgeEver 可以免费运行在 Cloudflare 配额内，无需购买或维护服务器；希望使用 VPS、NAS 或家庭服务器的用户，也可以通过 Docker 部署同一套应用。
+> VNote 可以免费运行在 Cloudflare 配额内，无需购买或维护服务器；希望使用 VPS、NAS 或家庭服务器的用户，也可以通过 Docker 部署同一套应用。
 
-> ⭐ 如果 EdgeEver 对你有帮助，欢迎点个 Star。你的支持会帮助更多人发现这个项目。
+> ⭐ 如果 VNote 对你有帮助，欢迎点个 Star。你的支持会帮助更多人发现这个项目。
 
-## 为什么做 EdgeEver
+## 为什么做 VNote
 
 很多**笔记与个人知识库**的用户，核心需求只是一个**可靠、开放、响应迅速**的个人知识库。然而，当下的主流方案都各有痛点：
 
@@ -51,7 +51,7 @@ EdgeEver 是一款现代化的开源笔记与个人知识库工作区。它保�
 * **思源笔记**：功能深厚且支持开源自托管，但 UI 交互更贴近 Obsidian 式的重度知识库而非传统商业云笔记的直觉三栏体验，全面的“块级（Block）”架构也使得日常随手记录与连续排版书写的心智负担偏重；且缺少零服务器成本的 Serverless 部署形态，多端同步主要依赖官方付费订阅，或需额外付费解锁 S3/WebDAV 同步特性并自备存储。
 * **AFFiNE**：主打文档与无限白板融合，堪称开源界的“重型航空母舰”；但多数个人用户日常要的其实是一台随叫随到、零油费、极其顺手的“电摩”。它与上面提到的思源笔记存在类似的日常使用负担，且白板形态不利于纯 Markdown 迁移；同步上，官方免费云受容量、单文件大小与版本历史等配额限制，扩容需付费订阅，自建则需运维 PostgreSQL、Redis 等多服务栈。
 
-**EdgeEver 恰好填补了这一空白**：整栈开源，提供真正**零感知、低延迟的多端瞬时云同步**，且全部服务均可免费自托管；同时保留经典三栏布局与流畅排版，万条笔记常驻依然轻盈丝滑，原生支持接入 AI Agent，部署维护零门槛、零费用。
+**VNote 恰好填补了这一空白**：整栈开源，提供真正**零感知、低延迟的多端瞬时云同步**，且全部服务均可免费自托管；同时保留经典三栏布局与流畅排版，万条笔记常驻依然轻盈丝滑，原生支持接入 AI Agent，部署维护零门槛、零费用。
 
 ## 在线演示
 
@@ -76,9 +76,9 @@ EdgeEver 是一款现代化的开源笔记与个人知识库工作区。它保�
 ### 浏览器网页裁剪插件
 
 <p>
-  <a href="https://chromewebstore.google.com/detail/edgeever-web-clipper/gjadpfmanienmlofajibkfkkpfdkclgo"><img src="https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/chrome/chrome.svg" alt="为 Google Chrome 安装 EdgeEver 网页裁剪插件" width="36" height="36" /></a>&nbsp;&nbsp;
-  <a href="https://chromewebstore.google.com/detail/edgeever-web-clipper/gjadpfmanienmlofajibkfkkpfdkclgo"><img src="https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/edge/edge.svg" alt="为 Microsoft Edge 安装 EdgeEver 网页裁剪插件" width="36" height="36" /></a>&nbsp;&nbsp;
-  <a href="https://addons.mozilla.org/zh-CN/firefox/addon/edgeever-web-clipper/"><img src="https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/firefox/firefox.svg" alt="为 Firefox 安装 EdgeEver 网页裁剪插件" width="36" height="36" /></a>
+  <a href="https://chromewebstore.google.com/detail/edgeever-web-clipper/gjadpfmanienmlofajibkfkkpfdkclgo"><img src="https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/chrome/chrome.svg" alt="为 Google Chrome 安装 VNote 网页裁剪插件" width="36" height="36" /></a>&nbsp;&nbsp;
+  <a href="https://chromewebstore.google.com/detail/edgeever-web-clipper/gjadpfmanienmlofajibkfkkpfdkclgo"><img src="https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/edge/edge.svg" alt="为 Microsoft Edge 安装 VNote 网页裁剪插件" width="36" height="36" /></a>&nbsp;&nbsp;
+  <a href="https://addons.mozilla.org/zh-CN/firefox/addon/edgeever-web-clipper/"><img src="https://raw.githubusercontent.com/alrra/browser-logos/58881b84c4d73adc03c06fa2c275a7abee02d935/src/firefox/firefox.svg" alt="为 Firefox 安装 VNote 网页裁剪插件" width="36" height="36" /></a>
 </p>
 
 - 支持提取网页正文为纯净 Markdown，或划选文字与图片、框选网页区域精准保存，直传自托管实例。
@@ -101,7 +101,7 @@ EdgeEver 是一款现代化的开源笔记与个人知识库工作区。它保�
 
 ## 不只是笔记
 
-除了作为个人笔记与知识库，EdgeEver 也可以直接作为 **AI 自动化内容创作的底座** 使用。借助原生 MCP / ACP、开放插件机制（支持定时任务与内置 AI 调用）、多形态富笔记（文档、多维表格、图表、信息图、海报）及全渠道采集分发能力，你可以用 AI Agent 或插件串联起「素材沉淀 → 自动生成 → 人工审校 → 一键发布」的完整内容工作流。
+除了作为个人笔记与知识库，VNote 也可以直接作为 **AI 自动化内容创作的底座** 使用。借助原生 MCP / ACP、开放插件机制（支持定时任务与内置 AI 调用）、多形态富笔记（文档、多维表格、图表、信息图、海报）及全渠道采集分发能力，你可以用 AI Agent 或插件串联起「素材沉淀 → 自动生成 → 人工审校 → 一键发布」的完整内容工作流。
 
 ## 部署
 
@@ -114,7 +114,7 @@ Cloudflare 在线部署可以选择以下两种方式之一：
 将下方提示词直接复制发送给 AI Agent（如 Codex、Claude Code、DeepSeek Harness、WorkBuddy、Antigravity 等）。执行过程中，如需访问 GitHub 或 Cloudflare，请确认权限范围并按提示完成授权。
 
 ```text
-请全程通过 GitHub 和 Cloudflare 在线部署 EdgeEver：
+请全程通过 GitHub 和 Cloudflare 在线部署 VNote：
 1. Fork https://github.com/tianma-if/edgeever。
 2. 在 Cloudflare 中创建 D1 `edgeever` 与 R2 `edgeever-resources`。
 3. 在 Workers & Pages 中选择「Start with Hello World!」，创建并部署名为 `edgeever` 的占位 Worker。
@@ -126,7 +126,7 @@ Cloudflare 在线部署可以选择以下两种方式之一：
    `main` 分支。
 6. 在该 Worker 的 Settings → Builds → API token 中选择或创建用于部署的
    Cloudflare API Token，并确保它具备目标账户的 D1 读取和编辑权限。
-7. 在 Fork 的 GitHub 仓库中进入 Actions → Update deployed EdgeEver，按提示启用工作流，
+7. 在 Fork 的 GitHub 仓库中进入 Actions → Update deployed VNote，按提示启用工作流，
    选择 `main` 分支并点击 Run workflow。在 Cloudflare 确认对应构建成功、部署完成后，验证 `/api/health` 和 `/api/openapi.json`，
    再用管理员用户名和密码验证登录。
    后续由该工作流自动同步正式版本，持续获得功能更新和问题修复。
@@ -147,7 +147,7 @@ Cloudflare 在线部署可以选择以下两种方式之一：
 4. **设置管理员密码**：在该 Worker 的 Settings → Variables and Secrets 中，选择 Secret 类型，添加 `EDGE_EVER_AUTH_PASSWORD` 并点击 Deploy。值为您指定的登录密码，建议至少 32 个字符。完成后再连接 Fork。
 5. **连接 Fork**：在已有 Worker 的 Settings → Builds → Connect 中选择 Fork 和生产分支 `main`。
 6. **配置部署权限**：在该 Worker 的 Settings → Builds → API token 中选择或创建用于部署的 Cloudflare API Token，并确保它具备目标账户的 D1 读取和编辑权限。
-7. **构建并验证**：在 Fork 的 GitHub 仓库中进入 Actions → Update deployed EdgeEver，按提示启用工作流， 选择 `main` 分支并点击 Run workflow。在 Cloudflare 确认对应构建成功、部署完成后，确认 `/api/health` 返回 `200`，并验证登录。后续由该工作流自动同步正式版本，持续获得功能更新和问题修复。
+7. **构建并验证**：在 Fork 的 GitHub 仓库中进入 Actions → Update deployed VNote，按提示启用工作流， 选择 `main` 分支并点击 Run workflow。在 Cloudflare 确认对应构建成功、部署完成后，确认 `/api/health` 返回 `200`，并验证登录。后续由该工作流自动同步正式版本，持续获得功能更新和问题修复。
 
 > 📖 包含具体参数与构建命令的详细步骤，请查看 [在线部署完整文档](docs/deploy-cloudflare-button.zh-CN.md)。
 
@@ -164,7 +164,7 @@ Cloudflare 在线部署可以选择以下两种方式之一：
 
 ### 方案三：在 VPS 或 NAS 上使用 Docker
 
-Docker 与 Cloudflare 共用同一套前端、API 路由、业务服务、鉴权、MCP 实现和 migration。容器使用 SQLite，并支持本地文件或 S3 兼容附件存储，提供 `amd64` 与 `arm64` 镜像。详见[使用 Docker 部署 EdgeEver](docs/deploy-docker.zh-CN.md)和[自托管与 Docker 架构](docs/self-hosting-architecture.zh-CN.md)。
+Docker 与 Cloudflare 共用同一套前端、API 路由、业务服务、鉴权、MCP 实现和 migration。容器使用 SQLite，并支持本地文件或 S3 兼容附件存储，提供 `amd64` 与 `arm64` 镜像。详见[使用 Docker 部署 VNote](docs/deploy-docker.zh-CN.md)和[自托管与 Docker 架构](docs/self-hosting-architecture.zh-CN.md)。
 
 使用 GitHub 托管的安装脚本和官方 GHCR 镜像：
 
@@ -172,7 +172,7 @@ Docker 与 Cloudflare 共用同一套前端、API 路由、业务服务、鉴权
 curl -fsSL https://edgeever.org/install.sh | bash
 ```
 
-该命令会自动拉取最新镜像、生成管理员密码，并使用 Docker Compose 启动 EdgeEver。手动部署与配置说明见 [Docker 部署文档](docs/deploy-docker.zh-CN.md)。
+该命令会自动拉取最新镜像、生成管理员密码，并使用 Docker Compose 启动 VNote。手动部署与配置说明见 [Docker 部署文档](docs/deploy-docker.zh-CN.md)。
 
 安装后默认每日自动更新。如需手动更新，请在部署服务器上运行 `~/edgeever/update.sh`。
 
@@ -184,20 +184,20 @@ curl -fsSL https://edgeever.org/install.sh | bash
 
 ### 数据导入导出与备份
 
-无论是日常数据备份、跨实例无缝迁移，还是从已有笔记平台迁入，EdgeEver 均提供完整可靠的数据流转方案：
+无论是日常数据备份、跨实例无缝迁移，还是从已有笔记平台迁入，VNote 均提供完整可靠的数据流转方案：
 
-- **EdgeEver 原生备份与还原**：在应用内进入 **个人中心** -> **导入与导出**，可随时导出或导入 EdgeEver ZIP 档案包。解压后的 `notes/` 目录保留清晰的纯文本 Markdown 文件与附件，可直接用于本地归档或独立阅读；内部结构化元数据则支持在不同 EdgeEver 实例间无损全量还原。导入时保留目标实例的既有数据，同 ID 内容自动覆盖更新。
+- **VNote 原生备份与还原**：在应用内进入 **个人中心** -> **导入与导出**，可随时导出或导入 VNote ZIP 档案包。解压后的 `notes/` 目录保留清晰的纯文本 Markdown 文件与附件，可直接用于本地归档或独立阅读；内部结构化元数据则支持在不同 VNote 实例间无损全量还原。导入时保留目标实例的既有数据，同 ID 内容自动覆盖更新。
 - **桌面端定时自动备份与异地副本**：在桌面客户端的 **备份与导入** 设置中支持开启本地定时自动备份，可自定义备份目录、周期（每周 / 每月）与快照保留份数，内容有变更时自动生成标准 ZIP 或 `.edgeever.enc` 加密归档；同时支持配置 WebDAV 异地副本，每次本地备份完成后自动上传至 NAS 或兼容存储。
-- **第三方笔记平滑迁入**：无论是通过 Web/桌面端图形界面原生一键导入（支持印象笔记/Evernote、Obsidian、Notion、思源笔记/SiYuan、flomo、Joplin 及通用 Markdown 文件与目录的完整笔记、层级与附件），还是借助 AI Agent (MCP) 协同迁入 Memos 等知识库，EdgeEver 均提供无缝、可验证的迁移能力。详见 [第三方笔记平滑迁入 EdgeEver 完整指南](docs/note-migration-guide.md)。
+- **第三方笔记平滑迁入**：无论是通过 Web/桌面端图形界面原生一键导入（支持印象笔记/Evernote、Obsidian、Notion、思源笔记/SiYuan、flomo、Joplin 及通用 Markdown 文件与目录的完整笔记、层级与附件），还是借助 AI Agent (MCP) 协同迁入 Memos 等知识库，VNote 均提供无缝、可验证的迁移能力。详见 [第三方笔记平滑迁入 VNote 完整指南](docs/note-migration-guide.md)。
 
 ### AI 与 MCP 协议互联
 
 在 **个人中心** -> **API / MCP** 中创建 API Token（支持全局或按笔记本精细化配置只读/读写权限）并一键复制 Remote MCP 配置，即可让 Claude Code、Codex、DeepSeek Harness、Antigravity 等 AI Agent 在授权范围内安全管理你的知识库。系统支持文本笔记、图表笔记（思维导图、流程图与架构图）、多维表格笔记与原生海报笔记的完整增删改查，Agent 还可管理笔记本目录、标签、附件、历史版本、笔记模板与 AI 指令。
 
-客户端配置、Token 权限、问题排查和 Agent 工作规则示例，请参阅 [在 MCP 客户端与 AI Agent 中使用 EdgeEver](docs/mcp-guide.zh-CN.md)。
+客户端配置、Token 权限、问题排查和 Agent 工作规则示例，请参阅 [在 MCP 客户端与 AI Agent 中使用 VNote](docs/mcp-guide.zh-CN.md)。
 
 > 💡 **场景启发：**
-> 让 AI 真正成为你的知识管家与创作外脑——不仅能将方案秒级生成为可交互的思维导图、流程图、架构图与多维表格，还能为 AI Agent 提供私有知识上下文。依托 EdgeEver 强大的富文本编辑与精美排版能力，AI 协同沉淀的不再是冰冷文本，而是结构工整、排版优雅、随时可一键分发的高品质知识资产。
+> 让 AI 真正成为你的知识管家与创作外脑——不仅能将方案秒级生成为可交互的思维导图、流程图、架构图与多维表格，还能为 AI Agent 提供私有知识上下文。依托 VNote 强大的富文本编辑与精美排版能力，AI 协同沉淀的不再是冰冷文本，而是结构工整、排版优雅、随时可一键分发的高品质知识资产。
 
 ### 多账号登录与存储管理
 
@@ -270,7 +270,7 @@ wrangler.toml     Cloudflare Workers、Assets、D1、R2 配置
 
 #### 数据存储模型
 
-EdgeEver 在数据库中同时保存三种内容形态，以兼顾编辑性能、开放性与全库检索效率：
+VNote 在数据库中同时保存三种内容形态，以兼顾编辑性能、开放性与全库检索效率：
 
 ```text
 content_json      TipTap/ProseMirror 文档，编辑器权威格式
@@ -288,7 +288,7 @@ content_text      全文搜索、摘要与快速索引使用
 我们非常欢迎社区贡献！贡献前请留意以下约定：
 
 - 提交代码前请仔细阅读 [贡献代码须知](CONTRIBUTING.zh-CN.md)。
-- **分支与部署隔离**：如果您的 GitHub Fork 同时用于在线部署 EdgeEver，请将 `main` 分支严格保留为只读部署分支；请从官方 `upstream/main` 创建新分支进行功能开发并提交 Pull Request，严禁在部署用的 `main` 分支上直接修改代码或执行 Sync fork。
+- **分支与部署隔离**：如果您的 GitHub Fork 同时用于在线部署 VNote，请将 `main` 分支严格保留为只读部署分支；请从官方 `upstream/main` 创建新分支进行功能开发并提交 Pull Request，严禁在部署用的 `main` 分支上直接修改代码或执行 Sync fork。
 
 ---
 
@@ -300,9 +300,9 @@ content_text      全文搜索、摘要与快速索引使用
 
 <h3 id="wechat-group">微信交流群</h3>
 
-欢迎加入 EdgeEver AI 交流群，这里聚集了大量 Vibe Coding 与 AI 玩家。一起交流前沿 AI 生产力与个人知识库的最佳实践。
+欢迎加入 VNote AI 交流群，这里聚集了大量 Vibe Coding 与 AI 玩家。一起交流前沿 AI 生产力与个人知识库的最佳实践。
 
-> 扫描下方二维码或添加微信 `m1245207870`（备注“EdgeEver 进群”），群主将手动邀请入群。
+> 扫描下方二维码或添加微信 `m1245207870`（备注“VNote 进群”），群主将手动邀请入群。
 
 <p align="center">
   <img src="assets/wechat-group-qr.jpg" alt="微信联系人二维码" width="260" />
@@ -310,7 +310,7 @@ content_text      全文搜索、摘要与快速索引使用
 
 ## 相关项目
 
-- [LeeeFReader](https://github.com/tianma-if/leeef-reader) —— 同作者开发的电子书阅读软件，支持将书摘自动同步到 EdgeEver。
+- [LeeeFReader](https://github.com/tianma-if/leeef-reader) —— 同作者开发的电子书阅读软件，支持将书摘自动同步到 VNote。
 
 ## 友情链接
 
@@ -318,28 +318,28 @@ content_text      全文搜索、摘要与快速索引使用
 
 ## 赞助与支持
 
-EdgeEver 是免费开源项目。保持跨平台客户端（macOS、Windows、Linux、iOS、Android）的持续演进、真机测试、证书签名以及多运行时生态建设，都需要长期的精力与资源投入。
+VNote 是免费开源项目。保持跨平台客户端（macOS、Windows、Linux、iOS、Android）的持续演进、真机测试、证书签名以及多运行时生态建设，都需要长期的精力与资源投入。
 
-- [支持 EdgeEver](docs/sponsor.zh-CN.md) —— 通过微信支付或支付宝自愿赞助
+- [支持 VNote](docs/sponsor.zh-CN.md) —— 通过微信支付或支付宝自愿赞助
 - [赞助商与合作伙伴](docs/partners.zh-CN.md) —— 支持基础设施、开发工具、服务或社区合作
 
 ## 致谢
 
-- EdgeEver 的笔记产品设计也参考了 [Evernote（印象笔记）](https://evernote.com/)、[Notion](https://www.notion.com/) 等成熟笔记工具的公开产品体验。相关功能由 EdgeEver 独立设计与实现。
-- 思维导图与可视化图表笔记的产品设计参考了 [XMind](https://xmind.com/) 和 [ProcessOn](https://www.processon.com/) 等图表工具的公开产品体验。相关功能由 EdgeEver 独立设计与实现。
-- EdgeEver 的海报设计工作台借鉴了向阳乔木（joeseesun）的 [Qiaomu Design](https://github.com/joeseesun/qiaomu-cover-design)，并基于其 MIT 开源许可改编了模板与字体排版引擎。
-- EdgeEver 图片分享卡片的主题视觉与排版参考了 [流光卡片](https://fireflycard.shushiai.com/)，感谢其设计带来的启发。
-- EdgeEver 的微信公众号一键排版与精选文章视觉样式参考了 [gzh-design-skill](https://github.com/isjiamu/gzh-design-skill)，感谢其在公众号排版与视觉设计上的启发。
+- VNote 的笔记产品设计也参考了 [Evernote（印象笔记）](https://evernote.com/)、[Notion](https://www.notion.com/) 等成熟笔记工具的公开产品体验。相关功能由 VNote 独立设计与实现。
+- 思维导图与可视化图表笔记的产品设计参考了 [XMind](https://xmind.com/) 和 [ProcessOn](https://www.processon.com/) 等图表工具的公开产品体验。相关功能由 VNote 独立设计与实现。
+- VNote 的海报设计工作台借鉴了向阳乔木（joeseesun）的 [Qiaomu Design](https://github.com/joeseesun/qiaomu-cover-design)，并基于其 MIT 开源许可改编了模板与字体排版引擎。
+- VNote 图片分享卡片的主题视觉与排版参考了 [流光卡片](https://fireflycard.shushiai.com/)，感谢其设计带来的启发。
+- VNote 的微信公众号一键排版与精选文章视觉样式参考了 [gzh-design-skill](https://github.com/isjiamu/gzh-design-skill)，感谢其在公众号排版与视觉设计上的启发。
 
 ## 商标与品牌使用
 
-EdgeEver 名称、Logo 及其他品牌标识用于识别官方项目。Fork 或修改版可以说明其“基于 EdgeEver”，但不得暗示官方身份或误导用户。开源许可不授予商标权利；其他使用须事先取得项目维护者的书面许可。
+VNote 名称、Logo 及其他品牌标识用于识别官方项目。Fork 或修改版可以说明其“基于 VNote”，但不得暗示官方身份或误导用户。开源许可不授予商标权利；其他使用须事先取得项目维护者的书面许可。
 
 ## 免责声明
 
-EdgeEver 是一款完全独立的开源笔记软件，由个人和社区自主开发维护。本项目与 Evernote®（印象笔记）及其关联公司不存在任何商业合作、授权、赞助或隶属关系。
+VNote 是一款完全独立的开源笔记软件，由个人和社区自主开发维护。本项目与 Evernote®（印象笔记）及其关联公司不存在任何商业合作、授权、赞助或隶属关系。
 
-EdgeEver 是自托管软件。除官方演示实例外，项目维护者不托管、控制或审核用户内容。实例中存储或展示的内容由用户或实例运营者负责，不代表项目维护者的立场。
+VNote 是自托管软件。除官方演示实例外，项目维护者不托管、控制或审核用户内容。实例中存储或展示的内容由用户或实例运营者负责，不代表项目维护者的立场。
 
 ## 贡献者
 
