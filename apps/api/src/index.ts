@@ -88,6 +88,7 @@ import {
 import { registerTagRoutes } from "./tag-routes";
 import { registerTemplateRoutes } from "./template-routes";
 import { registerAuthRoutes } from "./auth-routes";
+import { registerSsoRoutes } from "./sso-routes";
 import { registerApiTokenRoutes } from "./api-token-routes";
 import { registerObjectStorageRoutes } from "./object-storage-routes";
 import { registerAiRoutes } from "./ai-routes";
@@ -336,6 +337,7 @@ registerAuthRoutes(app, {
   tooManyLoginAttempts: (...args) => tooManyLoginAttempts(...args),
   verifyLogin: (...args) => verifyLogin(...args),
 });
+registerSsoRoutes(app);
 registerUserRoutes(app, {
   authenticateRequest: (...args) => authenticateRequest(...args),
   getInstanceUser: (...args) => getInstanceUser(...args),
