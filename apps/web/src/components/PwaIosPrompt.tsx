@@ -35,7 +35,7 @@ export const PwaIosPrompt = () => {
 
           <div className="min-w-0 flex-1">
             <h3 className="text-sm font-bold text-slate-900 leading-snug">
-              {t("pwa.iosPrompt.title") || "将 EdgeEver 安装到主屏幕"}
+              {t("pwa.iosPrompt.title") || "将 VNote 安装到主屏幕"}
             </h3>
             <p className="mt-1 text-xs text-slate-500 leading-normal">
               {t("pwa.iosPrompt.subtitle") || "享受全屏独立窗口，体验如原生 App 般丝滑的笔记与知识库工作区。"}
