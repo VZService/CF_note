@@ -172,7 +172,7 @@ export default defineConfig({
       manifest: {
         name: "VNote",
         short_name: "VNote",
-        description: "VNote：基于 Cloudflare 与 Docker 自托管的现代化开源笔记与 AI 个人知识库。",
+        description: "VNote：现代化开源笔记与 AI 个人知识库。",
         start_url: "/",
         scope: "/",
         display: "standalone",

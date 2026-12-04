@@ -686,7 +686,7 @@ export const fr = {
   },
   login: {
     title: "Se connecter à VNote",
-    subtitle: "Votre espace de notes personnel auto-hébergé",
+    subtitle: "Votre espace de notes personnel",
     username: "Nom d'utilisateur",
     password: "Mot de passe",
     submitting: "Connexion en cours...",

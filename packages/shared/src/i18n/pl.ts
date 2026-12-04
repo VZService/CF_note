@@ -536,7 +536,7 @@ export const pl = {
   },
   login: {
     title: "Zaloguj się do VNote",
-    subtitle: "Twój osobisty, samodzielnie hostowany obszar roboczy notatek",
+    subtitle: "Twój osobisty obszar roboczy notatek",
     username: "Nazwa użytkownika",
     password: "Hasło",
     submitting: "Logowanie...",

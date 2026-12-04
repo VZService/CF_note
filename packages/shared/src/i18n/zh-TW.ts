@@ -547,7 +547,7 @@ export const zhTW = {
   },
   login: {
     title: "登入 VNote",
-    subtitle: "你的自託管筆記工作區",
+    subtitle: "你的筆記工作區",
     username: "賬號",
     password: "密碼",
     submitting: "安全登入中...",

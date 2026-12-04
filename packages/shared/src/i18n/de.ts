@@ -686,7 +686,7 @@ export const de = {
   },
   "login": {
     "title": "Bei VNote anmelden",
-    "subtitle": "Dein persönlicher, selbst gehosteter Notizen-Arbeitsbereich",
+    "subtitle": "Dein persönlicher Notizen-Arbeitsbereich",
     "username": "Benutzername",
     "password": "Passwort",
     "submitting": "Anmeldung läuft...",

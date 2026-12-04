@@ -547,7 +547,7 @@ export const ru = {
   },
   login: {
     title: "Вход в VNote",
-    subtitle: "Ваше личное self-hosted пространство заметок",
+    subtitle: "Ваше личное пространство заметок",
     username: "Имя пользователя",
     password: "Пароль",
     submitting: "Вход…",

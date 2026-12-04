@@ -536,7 +536,7 @@ export const ja = {
   },
   login: {
     title: "VNote にサインイン",
-    subtitle: "あなた専用のセルフホスト型ノートワークスペース",
+    subtitle: "あなた専用のノートワークスペース",
     username: "ユーザー名",
     password: "パスワード",
     submitting: "サインインしています...",

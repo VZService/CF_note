@@ -686,7 +686,7 @@ export const es = {
   },
   "login": {
     "title": "Iniciar sesión en VNote",
-    "subtitle": "Tu espacio personal de notas autohospedado",
+    "subtitle": "Tu espacio personal de notas",
     "username": "Nombre de usuario",
     "password": "Contraseña",
     "submitting": "Iniciando sesión...",

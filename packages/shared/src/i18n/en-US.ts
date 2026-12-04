@@ -528,7 +528,7 @@ export const enUS = {
   },
   login: {
     title: "Sign in to VNote",
-    subtitle: "Your personal self-hosted notes workspace",
+    subtitle: "Your personal notes workspace",
     username: "Username",
     password: "Password",
     submitting: "Signing in...",
