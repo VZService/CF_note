@@ -1,3 +1,4 @@
+import { createKvBlobStore } from "./kv-blob-store";
 import type {
   BlobObjectAdapter,
   BlobStoreAdapter,
@@ -17,7 +18,8 @@ type _AssertCloudflareR2ObjectCompatible = AssertAssignable<
 /** Native Worker bindings are mentioned only at this platform boundary. */
 export type CloudflareStorageBindings = {
   DB: DatabaseAdapter;
-  RESOURCES: BlobStoreAdapter;
+  RESOURCES?: BlobStoreAdapter;
+  RESOURCES_KV?: KVNamespace;
 };
 
 /**
@@ -26,12 +28,20 @@ export type CloudflareStorageBindings = {
  */
 export const createCloudflareStorageAdapter = (
   bindings: CloudflareStorageBindings,
-): StorageAdapter => ({
-  db: bindings.DB,
-  resources: bindings.RESOURCES,
-  diagnostics: {
-    database: "d1",
-    resources: "r2",
-    migrationTable: "d1_migrations",
-  },
-});
+): StorageAdapter => {
+  const resources = bindings.RESOURCES ?? (bindings.RESOURCES_KV
+    ? createKvBlobStore(bindings.RESOURCES_KV)
+    : undefined);
+  if (!resources) {
+    throw new Error("Neither RESOURCES nor RESOURCES_KV is bound.");
+  }
+  return {
+    db: bindings.DB,
+    resources,
+    diagnostics: {
+      database: "d1",
+      resources: "r2",
+      migrationTable: "d1_migrations",
+    },
+  };
+};
