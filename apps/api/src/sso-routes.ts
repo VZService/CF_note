@@ -56,10 +56,41 @@ async function ssoFetch(env: any, path: string, init: RequestInit): Promise<Resp
   return fetch(SSO_BASE + path, init);
 }
 
+// 读取本站（VNote）在 VZSSO 后台配置的登录模式，缓存到 settings 表 60 秒
+export async function getSsoMode(env: any, db: any): Promise<"off" | "optional" | "required"> {
+  const key = "sso:mode:vnote";
+  try {
+    const row = await db.prepare("SELECT value, updated_at FROM settings WHERE key = ?").bind(key).first<{ value: string; updated_at: number }>();
+    if (row && Date.now() / 1000 - row.updated_at < 60 &&
+        ["off", "optional", "required"].includes(row.value)) {
+      return row.value as "off" | "optional" | "required";
+    }
+  } catch (_e) {}
+
+  let mode: "off" | "optional" | "required" = "optional";
+  try {
+    const res = await ssoFetch(env, "/api/sites/vnote/mode", {});
+    if (res.ok) {
+      const data = await res.json() as { mode?: string };
+      if (data.mode === "off" || data.mode === "optional" || data.mode === "required") mode = data.mode;
+    }
+  } catch (_e) {}
+
+  try {
+    const now = Math.floor(Date.now() / 1000);
+    await db.prepare("INSERT INTO settings (key, value, updated_at) VALUES (?, ?, ?) ON CONFLICT(key) DO UPDATE SET value = excluded.value, updated_at = excluded.updated_at")
+      .bind(key, mode, now).run();
+  } catch (_e) {}
+  return mode;
+}
+
 export const registerSsoRoutes = (app: Hono<AppEnv>) => {
   app.get("/api/v1/auth/sso-login", async (c: AppContext) => {
     const url = new URL(c.req.url);
     const origin = url.origin;
+    const env = c.env as any;
+    const db0 = env.storage && env.storage.db;
+    if (db0 && await getSsoMode(env, db0) === "off") return c.redirect(origin + "/", 302);
     const redirectUri = origin + "/api/v1/auth/sso-callback";
 
     const verifier = randomString(43);
