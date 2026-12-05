@@ -8,6 +8,7 @@ import { randomToken, SESSION_TOKEN_BYTES } from "./auth-crypto";
 import { sha256 } from "./hash-utils";
 import { createId, isoNow } from "./entity-utils";
 import { ensureUserWorkspace } from "./workspace-provisioning";
+import type { DatabaseAdapter } from "./storage-contract";
 
 const SSO_BASE = "https://sso.vzservice.top";
 const CLIENT_ID = "47260249AF2082e88033c62687505156dc738161D3DEbe510D1Fde05131c913F";
@@ -32,12 +33,12 @@ function redirectBack(origin: string, msg: string): Response {
   return new Response(null, { status: 302, headers: { Location: target.toString() } });
 }
 
-async function getVerifier(db: any, key: string): Promise<string | null> {
+async function getVerifier(db: DatabaseAdapter, key: string): Promise<string | null> {
   const row = await db.prepare("SELECT value FROM settings WHERE key = ?").bind(key).first<{ value: string }>();
   return row ? row.value : null;
 }
 
-async function putVerifier(db: any, key: string, value: string): Promise<void> {
+async function putVerifier(db: DatabaseAdapter, key: string, value: string): Promise<void> {
   const now = Math.floor(Date.now() / 1000);
   await db
     .prepare("INSERT INTO settings (key, value, updated_at) VALUES (?, ?, ?) ON CONFLICT(key) DO UPDATE SET value = excluded.value, updated_at = excluded.updated_at")
@@ -45,7 +46,7 @@ async function putVerifier(db: any, key: string, value: string): Promise<void> {
     .run();
 }
 
-async function deleteVerifier(db: any, key: string): Promise<void> {
+async function deleteVerifier(db: DatabaseAdapter, key: string): Promise<void> {
   await db.prepare("DELETE FROM settings WHERE key = ?").bind(key).run();
 }
 
@@ -57,7 +58,7 @@ async function ssoFetch(env: any, path: string, init: RequestInit): Promise<Resp
 }
 
 // 读取本站（VNote）在 VZSSO 后台配置的登录模式，缓存到 settings 表 60 秒
-export async function getSsoMode(env: any, db: any): Promise<"off" | "optional" | "required"> {
+export async function getSsoMode(env: any, db: DatabaseAdapter): Promise<"off" | "optional" | "required"> {
   const key = "sso:mode:vnote";
   try {
     const row = await db.prepare("SELECT value, updated_at FROM settings WHERE key = ?").bind(key).first<{ value: string; updated_at: number }>();
@@ -96,7 +97,7 @@ export const registerSsoRoutes = (app: Hono<AppEnv>) => {
     const verifier = randomString(43);
     const challenge = await challengeOf(verifier);
     const state = randomString(24);
-    const db = (c.env as any).storage.db;
+    const db = (c.env as unknown as { storage: { db: DatabaseAdapter } }).storage.db;
 
     await putVerifier(db, SSO_VERIFIER_PREFIX + state, verifier);
 
@@ -118,7 +119,7 @@ export const registerSsoRoutes = (app: Hono<AppEnv>) => {
       const env = c.env as any;
       const url = new URL(c.req.url);
       const origin = url.origin;
-      const db = env.storage.db;
+      const db = env.storage.db as DatabaseAdapter;
 
       const err = url.searchParams.get("error");
       const code = url.searchParams.get("code");
@@ -169,7 +170,7 @@ export const registerSsoRoutes = (app: Hono<AppEnv>) => {
           .bind(userId, email, "sso$" + crypto.randomUUID(), display, now, now)
           .run();
         user = { id: userId, username: email, display_name: display };
-        await ensureUserWorkspace(env, { id: user.id, username: user.username, displayName: user.display_name } as any);
+        await ensureUserWorkspace(db, user.id, user.username, "zh");
       }
 
       const tokenValue = randomToken(SESSION_TOKEN_BYTES);
