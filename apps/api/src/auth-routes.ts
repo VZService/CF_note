@@ -309,6 +309,13 @@ export const registerAuthRoutes = (
   });
 
   app.post("/api/v1/auth/login", zValidator("json", LoginSchema), async (context) => {
+    const envAny = context.env as any;
+    if (envAny.storage && envAny.storage.db) {
+      const { getSsoMode } = await import("./sso-routes");
+      if (await getSsoMode(envAny, envAny.storage.db) === "required") {
+        return context.json({ error: "sso_required", message: "本站已切换为仅 VZSSO 登录，请使用统一登录入口" }, 403);
+      }
+    }
     const authMode = await dependencies.getInstanceAuthMode(context.env);
     if (authMode === "unconfigured") return authNotConfigured(context);
 
